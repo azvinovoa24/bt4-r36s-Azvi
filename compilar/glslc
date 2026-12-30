@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+# glslc's command line, done by glslangValidator
+import sys, subprocess
+o, st = [], None
+for x in sys.argv[1:]:
+    if x == '-O': continue
+    if x.startswith('-fshader-stage='): st = x.split('=')[1]
+    else: o.append(x)
+sys.exit(subprocess.run(['glslangValidator', '-V', '-S', st] + o, stdout=sys.stderr).returncode)

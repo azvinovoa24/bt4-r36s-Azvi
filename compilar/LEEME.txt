@@ -1,0 +1,8 @@
+COMO SE COMPILA / HOW IT IS BUILT
+Motor / engine: github.com/dfdx047/Tenkaichi3DecompAndroid, commit 366b4600a2f6a38bf6bb7d6765b248f988717029, carpeta/folder bt4
+SDL3: github.com/libsdl-org/SDL, commit 4efb4a0d95e8187a77f2574d197e6843e483c5bf
+1. git apply ../cambios/cambios-R36S.diff  (la parte bt4/... en el motor; la parte src/... en SDL / the bt4/... part goes to the engine, src/... to SDL)
+2. SDL: cmake -DCMAKE_TOOLCHAIN_FILE=tc.cmake -B build-arm64 (con/with ALSA + KMSDRM)
+3. Motor / engine: python3 port/tools/linux_arm64.py compile link --stubs   (rutas arriba del archivo / paths at the top of the file)
+gles_all.c, asound_s.c + asound_v.map: bibliotecas vacias solo para enlazar / empty libraries, only to link against
+emp.sh: enlaza y empaqueta / links and packs

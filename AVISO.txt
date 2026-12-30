@@ -1,0 +1,19 @@
+PORT DE BT4 PARA R36S
+Creador del port para R36S: Azvi_Novoa.
+Copyright (C) 2026 Azvi_Novoa, por los cambios hechos para R36S, en todo lo que la ley proteja.
+
+1. EL PROGRAMA. Software libre con licencia GNU AGPL-3.0 (BT4decomp-AGPL.txt), con partes MIT (LICENSE-MIT) y las bibliotecas de los demas archivos de esta carpeta.
+   Es una version modificada en diciembre de 2026 por Azvi_Novoa, para R36S, de: github.com/dfdx047/Tenkaichi3DecompAndroid (carpeta bt4), commit 366b460. Lo que ya existia sigue siendo de sus autores.
+   Los cambios completos: cambios-R36S.diff. Como se compila: compilar/LEEME.txt. El codigo fuente completo se publica junto a este paquete.
+2. ATRIBUCION (AGPL-3.0, seccion 7 b). Quien comparta o modifique los cambios para R36S debe conservar este texto: "Port para R36S creado por Azvi_Novoa".
+3. NOMBRE Y LOGO (AGPL-3.0, seccion 7 e). Los nombres AZVI y Azvi_Novoa y el logo de AZVI (azvi.png) son de su dueno y no los cubre la AGPL. Se pueden copiar sin cambios junto a este paquete; no se pueden usar para presentar otra version como si fuera de Azvi_Novoa.
+
+R36S PORT OF BT4
+R36S port created by Azvi_Novoa.
+Copyright (C) 2026 Azvi_Novoa, for the changes made for the R36S, to the extent the law protects them.
+
+1. THE PROGRAM. Free software under the GNU AGPL-3.0 (BT4decomp-AGPL.txt), parts under MIT (LICENSE-MIT), plus the libraries of the other files in this folder.
+   This is a version modified in December 2026 by Azvi_Novoa, for the R36S, of: github.com/dfdx047/Tenkaichi3DecompAndroid (folder bt4), commit 366b460. What already existed remains its authors'.
+   All the changes: cambios-R36S.diff. How to build it: compilar/LEEME.txt. The complete source code is published next to this package.
+2. ATTRIBUTION (AGPL-3.0, section 7 b). Whoever shares or modifies the changes for the R36S must keep this text: "R36S port created by Azvi_Novoa".
+3. NAME AND LOGO (AGPL-3.0, section 7 e). The names AZVI and Azvi_Novoa and the AZVI logo (azvi.png) belong to their owner and are not covered by the AGPL. They may be copied unchanged with this package; they may not be used to present another version as Azvi_Novoa's.
